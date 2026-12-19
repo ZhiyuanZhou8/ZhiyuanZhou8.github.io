@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zhiyuan Zhou (周致远) — Fudan University</title>
+  <meta name="description" content="Zhiyuan Zhou (周致远) — Ph.D. Student at Fudan University. Research on trustworthy autonomous driving, robotic manipulation, cross-model collaboration, and AI for Science." />
+  <meta name="author" content="Zhiyuan Zhou" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Zhiyuan Zhou (周致远) — Academic Homepage" />
+  <meta property="og:description" content="Ph.D. Student at Fudan University. Collaborative Intelligent Systems, Embodied AI, and AI for Science." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/avatar.jpg" />
+
+  <!-- Minimal Academic Monogram Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23143B73'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='Georgia,serif' font-size='34' font-weight='600'%3EZ%3C/text%3E%3C/svg%3E" />
+
+  <!-- Typography: Editorial Serif + Humanist Sans + Crisp Mono (graceful local fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Sticky Minimal Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Back to top">
+        <span class="brand-name" id="brandName">Zhiyuan Zhou</span>
+        <span class="brand-sep">·</span>
+        <span class="brand-affil" id="brandAffil">Fudan University</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#research" data-i18n="navResearch">Research</a>
+        <a href="#news" data-i18n="navNews">News</a>
+        <a href="#publications" data-i18n="navPublications">Publications</a>
+        <a href="#background" data-i18n="navBackground">Honors &amp; Bio</a>
+
+        <div class="nav-controls">
+          <button type="button" class="ctrl-btn lang-btn" id="langToggle" aria-label="Switch language" title="Switch EN / 中文">
+            中文
+          </button>
+          <button type="button" class="ctrl-btn icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero / Scholar Profile -->
+    <section class="hero" aria-label="Profile">
+      <div class="hero-header">
+        <figure class="portrait-frame">
+          <img id="scholarAvatar" src="assets/img/avatar.jpg" alt="Portrait of Zhiyuan Zhou" width="800" height="1000" loading="eager" />
+        </figure>
+
+        <div class="hero-identity">
+          <h1 class="scholar-name">
+            <span id="scholarName">Zhiyuan Zhou</span>
+            <span class="scholar-name-sub" id="scholarNameSub">周致远</span>
+          </h1>
+          <p class="scholar-role" id="scholarRole">Ph.D. Student · Fudan University</p>
+
+          <div class="identity-meta">
+            <span class="meta-line" id="portraitLocation">Shanghai, China</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <button type="button" class="email-copy-inline" id="emailCopyInline" title="Click to copy email">
+              <span id="portraitEmail">zhouzy25@m.fudan.edu.cn</span>
+            </button>
+          </div>
+
+          <div class="profile-links" id="profileLinks"></div>
+        </div>
+      </div>
+
+      <div class="scholar-bio" id="scholarBio"></div>
+    </section>
+
+    <hr class="section-rule" />
+
+    <!-- Research Agenda (The Bridge Between PhD Student & PI) -->
+    <section class="section" id="research" aria-labelledby="researchHeading">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="researchHeading">Research Agenda</h2>
+          <p class="section-kicker" id="researchTagline">Collaborative Intelligent Systems, Embodied AI, and AI for Science</p>
+        </div>
+      </div>
+      <p class="section-lead" id="researchIntro"></p>
+
+      <div class="pillars-grid" id="pillarsGrid"></div>
+    </section>
+
+    <hr class="section-rule" />
+
+    <!-- News / Highlights -->
+    <section class="section" id="news" aria-labelledby="newsHeading">
+      <div class="section-head">
+        <h2 class="section-title" id="newsHeading" data-i18n="newsHeading">News</h2>
+      </div>
+      <ul class="news-list" id="newsList"></ul>
+    </section>
+
+    <hr class="section-rule" />
+
+    <!-- Publications -->
+    <section class="section" id="publications" aria-labelledby="pubHeading">
+      <div class="section-head pub-section-head">
+        <div>
+          <h2 class="section-title" id="pubHeading" data-i18n="pubHeading">Publications</h2>
+          <p class="pub-legend" id="pubLegend">* Equal contribution &nbsp;·&nbsp; † Corresponding author</p>
+        </div>
+        <div class="pub-filters" id="pubFilters" role="tablist" aria-label="Filter publications"></div>
+      </div>
+
+      <div class="pub-list" id="pubList"></div>
+    </section>
+
+    <hr class="section-rule" />
+
+    <!-- Education & Experience -->
+    <section class="section" id="background" aria-labelledby="bgHeading">
+      <div class="section-head">
+        <h2 class="section-title" id="bgHeading" data-i18n="eduHeading">Education &amp; Experience</h2>
+      </div>
+      <ol class="timeline-list" id="educationList"></ol>
+    </section>
+
+    <hr class="section-rule" />
+
+    <!-- Selected Honors -->
+    <section class="section" id="honors" aria-labelledby="honorsHeading">
+      <div class="section-head">
+        <h2 class="section-title" id="honorsHeading" data-i18n="honorsHeading">Selected Honors</h2>
+      </div>
+      <div id="honorsContainer"></div>
+    </section>
+
+    <hr class="section-rule" />
+
+    <!-- Academic Activities & Service -->
+    <section class="section" id="service" aria-labelledby="serviceSubHeading">
+      <div class="section-head">
+        <h2 class="section-title" id="serviceSubHeading" data-i18n="serviceSubHeading">Academic Activities &amp; Service</h2>
+      </div>
+      <ul class="service-list" id="serviceList"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        © <span id="footerYear">2026</span> <span id="footerName">Zhiyuan Zhou</span> ·
+        <span id="footerAffil">Fudan University</span>
+      </p>
+      <p class="footer-meta">
+        <span id="footerUpdatedLabel">Last updated</span>: <span id="footerUpdated">December 2026</span>
+        <span class="footer-sep">·</span>
+        <a href="#top" class="footer-top" id="backToTop">Top ↑</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Figure Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Figure preview">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <figure class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close figure preview">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Minimal Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/data/profile.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
