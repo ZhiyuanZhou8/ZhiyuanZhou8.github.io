@@ -116,8 +116,8 @@ window.SITE_DATA = {
   news: [
     {
       date: "2026.12",
-      en: "<em>GRACE</em> (asynchronous graded SLM–LLM collaboration) accepted to <strong>ICLR 2027</strong>.",
-      zh: "大小语言模型异步协同工作 <em>GRACE</em> 被 <strong>ICLR 2027</strong> 录用。",
+      en: "<em>GRACE</em> accepted to <strong>ICLR 2027</strong>.",
+      zh: "<em>GRACE</em> 被 <strong>ICLR 2027</strong> 录用。",
     },
     {
       date: "2026.11",
